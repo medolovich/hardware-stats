@@ -1,0 +1,24 @@
+#include <windows.h>
+1 RT_MANIFEST "app.manifest"
+1 ICON "app.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,2,0,0
+PRODUCTVERSION 0,2,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904B0"
+        {
+            VALUE "FileDescription", "sys-stats: CPU, GPU and RAM overlay"
+            VALUE "FileVersion", "0.2.0"
+            VALUE "InternalName", "sys-stats"
+            VALUE "OriginalFilename", "sys-stats.exe"
+            VALUE "ProductName", "sys-stats"
+            VALUE "ProductVersion", "0.2.0"
+        }
+    }
+    BLOCK "VarFileInfo" { VALUE "Translation", 0x0409, 0x04B0 }
+}
